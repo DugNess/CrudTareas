@@ -1,0 +1,329 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|c:\\users\\alvin\\source\\repos\\crudtareas\\crudtareas\\services\\tareaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|solutionrelative:crudtareas\\services\\tareaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|c:\\users\\alvin\\source\\repos\\crudtareas\\crudtareas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|solutionrelative:crudtareas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|c:\\users\\alvin\\source\\repos\\crudtareas\\crudtareas\\middlewares\\notfoundmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|solutionrelative:crudtareas\\middlewares\\notfoundmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|c:\\users\\alvin\\source\\repos\\crudtareas\\crudtareas\\middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|solutionrelative:crudtareas\\middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|c:\\users\\alvin\\source\\repos\\crudtareas\\crudtareas\\middlewares\\validationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|solutionrelative:crudtareas\\middlewares\\validationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|c:\\users\\alvin\\source\\repos\\crudtareas\\crudtareas\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|solutionrelative:crudtareas\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|c:\\users\\alvin\\source\\repos\\crudtareas\\crudtareas\\repositories\\itareasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|solutionrelative:crudtareas\\repositories\\itareasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|c:\\users\\alvin\\source\\repos\\crudtareas\\crudtareas\\repositories\\tareasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|solutionrelative:crudtareas\\repositories\\tareasrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|c:\\users\\alvin\\source\\repos\\crudtareas\\crudtareas\\models\\tarea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|solutionrelative:crudtareas\\models\\tarea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|c:\\users\\alvin\\source\\repos\\crudtareas\\crudtareas\\models\\docente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|solutionrelative:crudtareas\\models\\docente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|c:\\users\\alvin\\source\\repos\\crudtareas\\crudtareas\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|solutionrelative:crudtareas\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|c:\\users\\alvin\\source\\repos\\crudtareas\\crudtareas\\crudtareas.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|solutionrelative:crudtareas\\crudtareas.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|c:\\users\\alvin\\source\\repos\\crudtareas\\crudtareas\\controllers\\tareascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|solutionrelative:crudtareas\\controllers\\tareascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|c:\\users\\alvin\\source\\repos\\crudtareas\\crudtareas\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|solutionrelative:crudtareas\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|c:\\users\\alvin\\source\\repos\\crudtareas\\crudtareas\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|solutionrelative:crudtareas\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|c:\\users\\alvin\\source\\repos\\crudtareas\\crudtareas\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|solutionrelative:crudtareas\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|c:\\users\\alvin\\source\\repos\\crudtareas\\crudtareas\\crudtareas.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|solutionrelative:crudtareas\\crudtareas.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|c:\\users\\alvin\\source\\repos\\crudtareas\\crudtareas\\controllers\\docentescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|solutionrelative:crudtareas\\controllers\\docentescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|c:\\users\\alvin\\source\\repos\\crudtareas\\crudtareas\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{682EF8CF-96FD-44E4-893C-D60C50ADCF69}|CrudTareas\\CrudTareas.csproj|solutionrelative:crudtareas\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotFoundMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Middlewares\\NotFoundMiddleware.cs",
+              "RelativeDocumentMoniker": "CrudTareas\\Middlewares\\NotFoundMiddleware.cs",
+              "ToolTip": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Middlewares\\NotFoundMiddleware.cs",
+              "RelativeToolTip": "CrudTareas\\Middlewares\\NotFoundMiddleware.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T23:31:53.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CrudTareas\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CrudTareas\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwvxoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T06:54:08.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TareasRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Repositories\\TareasRepository.cs",
+              "RelativeDocumentMoniker": "CrudTareas\\Repositories\\TareasRepository.cs",
+              "ToolTip": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Repositories\\TareasRepository.cs",
+              "RelativeToolTip": "CrudTareas\\Repositories\\TareasRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T15:18:47.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Tarea.cs",
+              "DocumentMoniker": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Models\\Tarea.cs",
+              "RelativeDocumentMoniker": "CrudTareas\\Models\\Tarea.cs",
+              "ToolTip": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Models\\Tarea.cs",
+              "RelativeToolTip": "CrudTareas\\Models\\Tarea.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T22:54:14.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Docente.cs",
+              "DocumentMoniker": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Models\\Docente.cs",
+              "RelativeDocumentMoniker": "CrudTareas\\Models\\Docente.cs",
+              "ToolTip": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Models\\Docente.cs",
+              "RelativeToolTip": "CrudTareas\\Models\\Docente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T06:52:25.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Program.cs",
+              "RelativeDocumentMoniker": "CrudTareas\\Program.cs",
+              "ToolTip": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Program.cs",
+              "RelativeToolTip": "CrudTareas\\Program.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T22:59:14.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TareaServices.cs",
+              "DocumentMoniker": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Services\\TareaServices.cs",
+              "RelativeDocumentMoniker": "CrudTareas\\Services\\TareaServices.cs",
+              "ToolTip": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Services\\TareaServices.cs",
+              "RelativeToolTip": "CrudTareas\\Services\\TareaServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T22:57:44.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Middlewares\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "CrudTareas\\Middlewares\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Middlewares\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "CrudTareas\\Middlewares\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAgwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T15:39:33.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ValidationMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Middlewares\\ValidationMiddleware.cs",
+              "RelativeDocumentMoniker": "CrudTareas\\Middlewares\\ValidationMiddleware.cs",
+              "ToolTip": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Middlewares\\ValidationMiddleware.cs",
+              "RelativeToolTip": "CrudTareas\\Middlewares\\ValidationMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T15:39:24.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ITareasRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Repositories\\ITareasRepository.cs",
+              "RelativeDocumentMoniker": "CrudTareas\\Repositories\\ITareasRepository.cs",
+              "ToolTip": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Repositories\\ITareasRepository.cs",
+              "RelativeToolTip": "CrudTareas\\Repositories\\ITareasRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T22:55:27.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "CrudTareas\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Models\\Usuario.cs",
+              "RelativeToolTip": "CrudTareas\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T06:51:54.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CrudTareas.http",
+              "DocumentMoniker": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\CrudTareas.http",
+              "RelativeDocumentMoniker": "CrudTareas\\CrudTareas.http",
+              "ToolTip": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\CrudTareas.http",
+              "RelativeToolTip": "CrudTareas\\CrudTareas.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-19T15:42:20.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TareasController.cs",
+              "DocumentMoniker": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Controllers\\TareasController.cs",
+              "RelativeDocumentMoniker": "CrudTareas\\Controllers\\TareasController.cs",
+              "ToolTip": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Controllers\\TareasController.cs",
+              "RelativeToolTip": "CrudTareas\\Controllers\\TareasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T22:58:35.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CrudTareas\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CrudTareas\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwCsAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T14:17:30.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\appsettings.json",
+              "RelativeDocumentMoniker": "CrudTareas\\appsettings.json",
+              "ToolTip": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\appsettings.json",
+              "RelativeToolTip": "CrudTareas\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-19T06:56:33.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "CrudTareas\\Models\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "CrudTareas\\Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T14:16:59.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CrudTareas.csproj",
+              "DocumentMoniker": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\CrudTareas.csproj",
+              "RelativeDocumentMoniker": "CrudTareas\\CrudTareas.csproj",
+              "ToolTip": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\CrudTareas.csproj",
+              "RelativeToolTip": "CrudTareas\\CrudTareas.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-28T22:54:43.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "CrudTareas\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "CrudTareas\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T06:57:05.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DocentesController.cs",
+              "DocumentMoniker": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Controllers\\DocentesController.cs",
+              "RelativeDocumentMoniker": "CrudTareas\\Controllers\\DocentesController.cs",
+              "ToolTip": "C:\\Users\\alvin\\source\\repos\\CrudTareas\\CrudTareas\\Controllers\\DocentesController.cs",
+              "RelativeToolTip": "CrudTareas\\Controllers\\DocentesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T06:57:32.21Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
